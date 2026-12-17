@@ -1,0 +1,44 @@
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Java and Spring Boot
+target/
+*.class
+
+# Angular and Node.js
+node_modules/
+dist/
+.angular/
+out-tsc/
+coverage/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+*.p12
+*.jks
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db/backend/src/main/resources/application.properties

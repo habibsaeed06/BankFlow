@@ -1,0 +1,96 @@
+# BankFlow - Backend Git Ignore
+
+# Maven and Gradle
+target/
+build/
+.gradle/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Build Artifacts
+*.class
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Visual Studio Code
+.vscode/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.gz
+logs/
+
+# Application Configuration
+# application.properties
+application.yml
+application.yaml
+application-*.properties
+application-*.yml
+application-*.yaml
+
+# Allow Sample Configuration
+!application.properties.sample
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Private Keys and Certificates
+*.pem
+*.key
+*.p12
+*.jks
+
+# Local Database Files and Backups
+*.h2.db
+*.mv.db
+*.dump
+*.backup
+
+# Docker Volumes
+docker/mysql/data/
+docker/postgres/data/
+docker/redis/data/
+
+# Node Dependencies
+node_modules/
+
+# Test Reports
+test-output/
+coverage/
+
+# Temporary Files
+*.tmp
+*.swp
+*.bak
+
+# Local Postman collections and environments
+*.postman_collection.json
+*.postman_environment.json
+*.postman_globals.json
+
+# Unused legacy Docker configuration
+/docker/
+/Dockerfile
+
+/backend/src/main/resources/application.properties
