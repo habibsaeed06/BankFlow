@@ -28,6 +28,8 @@ application-local.yaml
 *.key
 *.p12
 *.jks
+/BankFlow-Backend/src/main/resources/application.properties
+/gitleaks-report.json
 
 # Logs
 *.log
@@ -41,7 +43,4 @@ yarn-error.log*
 
 # Operating system files
 .DS_Store
-Thumbs.db/backend/src/main/resources/application.properties
-
-/backend/src/main/resources/application.properties
-/gitleaks-report.json
+Thumbs.db

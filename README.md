@@ -4,7 +4,7 @@ BankFlow is a full-stack digital banking application that enables users to manag
 
 ## Dashboard Preview
 
-![BankFlow Dashboard](frontend/src/assets/dashboard.png)
+![BankFlow Dashboard](BankFlow-Frontend/src/assets/dashboard.png)
 
 ## Features
 
@@ -64,7 +64,7 @@ cd BankFlow
 5. Start the Spring Boot application.
 
 ```powershell
-cd backend
+cd BankFlow-Backend
 .\mvnw.cmd spring-boot:run
 ```
 
@@ -75,7 +75,7 @@ Backend URL: `http://localhost:8180`
 Open a separate terminal from the project root.
 
 ```bash
-cd frontend
+cd BankFlow-Frontend
 npm ci
 npm start
 ```
